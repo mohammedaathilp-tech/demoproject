@@ -4,3 +4,10 @@ file : index
 create new repo 
 then create new file and commits changes 
 now goto file and edit using edit button 
+
+now open vscode and  create .html file and now paste a conten copy form ai 
+now install live srever extension in vscode
+
+then  click golive now html is open on a browser
+
+now goto terminal type git init
